@@ -1,19 +1,30 @@
 public class Main {
     public static void main(String[] args) {
-        Flight aEconomyDomestic = new DomesticFlight();
-        System.out.println(aEconomyDomestic.getDescription());
-        System.out.println(aEconomyDomestic.cost());
+//        Flight aEconomyDomestic = new DomesticFlight();
+//        System.out.println(aEconomyDomestic.getDescription());
+//        System.out.println(aEconomyDomestic.cost());
+//
+//        aEconomyDomestic.showInformation();
+//
+//        Flight aEconomyInternational = new InternationFlight();
+//        System.out.println(aEconomyInternational.getDescription());
+//        System.out.println(aEconomyInternational.cost());
+//
+//        aEconomyDomestic = new BusinessFlightDecorator(aEconomyDomestic);
+//        System.out.println(aEconomyDomestic.getDescription());
+//        System.out.println(aEconomyDomestic.cost());
+//        aEconomyDomestic.showInformation();
 
-        aEconomyDomestic.showInformation();
+        FlightFactory InterFlight = new InternationalFlightFactory();
+        FlightFactory domesticFlight = new DomesticFlightFactory();
 
-        Flight aEconomyInternational = new InternationFlight();
-        System.out.println(aEconomyInternational.getDescription());
-        System.out.println(aEconomyInternational.cost());
+        InterFlight.bookFlight("premium");
+        InterFlight.bookFlight("business");
+        InterFlight.bookFlight("first");
 
-        aEconomyDomestic = new BusinessFlightDecorator(aEconomyDomestic);
-        System.out.println(aEconomyDomestic.getDescription());
-        System.out.println(aEconomyDomestic.cost());
-        aEconomyDomestic.showInformation();
+        domesticFlight.bookFlight("premium");
+        domesticFlight.bookFlight("business");
+        domesticFlight.bookFlight("first");
 
 
     }
