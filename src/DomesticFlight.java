@@ -5,6 +5,6 @@ public class DomesticFlight extends Flight{
 
     @Override
     double cost() {
-        return 3500;
+        return 4500;
     }
 }
