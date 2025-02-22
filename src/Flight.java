@@ -7,6 +7,6 @@ public abstract class Flight {
     }
 
     public void showInformation() {
-        System.out.println("\n" + "You've selected :" + getDescription()  + "\nราคา " + cost() );
+        System.out.println("\n" + "You've selected :" + getDescription()  + "\nprice : " + cost() );
     }
 }
