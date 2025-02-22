@@ -5,4 +5,8 @@ public abstract class Flight {
     public String getDescription() {
         return description;
     }
+
+    public void showInformation() {
+        System.out.println("\n" + "You've selected :" + getDescription()  + "\nราคา " + cost() );
+    }
 }
