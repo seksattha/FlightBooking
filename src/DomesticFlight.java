@@ -1,6 +1,6 @@
 public class DomesticFlight extends Flight{
     public DomesticFlight() {
-        description = "เที่ยวบินภายในประเทศ";
+        description = "domestic flight";
     }
 
     @Override
