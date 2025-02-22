@@ -9,7 +9,7 @@ public class PremiumFlightDecorator extends FlightDecorator{
 
 
     @Override
-    public String getDecoratedDescription() {
+    public String getDescription() {
         return decoratedflight.getDescription() + "Premium Economy";
         //ตรงนี้ไปเอา getDescription ที่คลาสใน abstract ของ Flight มาใช้งาน แล้วก็เพิ่มของใหม่เอาไปว่า Economy
     }

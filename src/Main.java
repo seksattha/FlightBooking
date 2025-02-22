@@ -1,5 +1,17 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello, World!");
+        Flight aEconomyDomestic = new DomesticFlight();
+        System.out.println(aEconomyDomestic.getDescription());
+        System.out.println(aEconomyDomestic.cost());
+
+        Flight aEconomyInternational = new InternationFlight();
+        System.out.println(aEconomyInternational.getDescription());
+        System.out.println(aEconomyInternational.cost());
+
+        aEconomyDomestic = new BusinessFlightDecorator(aEconomyDomestic);
+        System.out.println(aEconomyDomestic.getDescription());
+        System.out.println(aEconomyDomestic.cost());
+
+
     }
 }
